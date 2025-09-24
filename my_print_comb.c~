@@ -1,0 +1,31 @@
+/*
+** EPITECH PROJECT, 2025
+** day03
+** File description:
+** day03
+*/
+
+#include <stdio.h>
+#include <unistd.h>
+
+void myputchar(char c)
+{
+    write(1,&c,3);
+}
+
+void putnbr(int nb)
+{
+	c
+}
+
+int my_print_digits(void)
+{
+	int number = 001;
+	
+	for(number = 001; number < 1000; number ++)
+	{
+		putnbr(number);		
+	}
+	myputchar('\n');
+}
+
