@@ -5,6 +5,8 @@
 ** day03
 */
 
+void my_putchar(char c)
+
 int my_print_revalpha(void)
 {
     char lettre = 'z';

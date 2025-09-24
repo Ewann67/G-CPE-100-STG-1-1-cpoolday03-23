@@ -5,6 +5,8 @@
 ** day03
 */
 
+void my_putchar(char c)
+
 int my_isneg(int n)
 {
     if (n >= 0){
