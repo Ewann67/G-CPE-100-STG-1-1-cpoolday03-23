@@ -8,18 +8,16 @@
 #include <stdio.h>
 #include <unistd.h>
 
-void myputchar(char c){
+void myputchar(char c)
+{
     write(1,&c,1);
 }
 
-void my_print_alpha(void){
+int my_print_alpha(void)
+{
     char lettre = 'a';
-    for(lettre = 'a'; lettre <= 'z';lettre ++){
+    for(lettre = 'a'; lettre <= 'z';lettre ++)
+    {
         myputchar(lettre);
     }
     myputchar('\n');
-}
-
-int main(void){
-    my_print_alpha();
-}
