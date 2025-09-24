@@ -5,7 +5,7 @@
 ** day03
 */
 
-void my_isneg(int n)
+int my_isneg(int n)
 {
     if (n >= 0){
         print('P');
