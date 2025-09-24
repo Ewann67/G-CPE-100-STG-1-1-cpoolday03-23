@@ -8,24 +8,22 @@
 #include <stdio.h>
 #include <unistd.h>
 
-void myputchar(char c)
+void my_putchar(char c)
 {
-    write(1,&c,1);
+    write(1, &c, 1);
 }
 
 void putnbr(int nb)
 {
-	myputchar(nb + '0');
+    my_putchar(nb + '0');
 }
 
 int my_print_digits(void)
 {
-	int number = 1;
-	
-	for(number = 1; number < 10; number ++)
-	{
-		putnbr(number);		
-	}
-	myputchar('\n');
-}
+    int number = 1;
 
+    for (number = 1; number < 10; number++){
+        putnbr(number);
+    }
+    my_putchar('\n');
+}

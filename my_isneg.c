@@ -5,29 +5,12 @@
 ** day03
 */
 
-#include <stdio.h>
-#include <unistd.h>
-
-void print(char c)
-{
-	write(1,&c,1);
-}
-
 void my_isneg(int n)
 {
-		if(n >= 0)
-		{
-			print('P');
-		}
-		else
-		{
-			print('N');
-		}
-
-		print('\n');
-}
-
-int main(void)
-{
-	my_isneg(-2);	
+    if (n >= 0){
+        print('P');
+    } else {
+        my_putchar('N');
+    }
+    my_putchar('\n');
 }

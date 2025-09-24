@@ -5,19 +5,12 @@
 ** day03
 */
 
-#include <stdio.h>
-#include <unistd.h>
-
-void myputchar(char c)
-{
-    write(1,&c,1);
-}
-
 int my_print_revalpha(void)
 {
-	char lettre = 'z';
-	    for(lettre = 'z'; lettre >= 'a';lettre --)
-	    {
-	        myputchar(lettre);
-	    }
-	    myputchar('\n');
+    char lettre = 'z';
+
+    for (lettre = 'z'; lettre >= 'a'; lettre--){
+        my_putchar(lettre);
+    }
+    my_putchar('\n');
+}

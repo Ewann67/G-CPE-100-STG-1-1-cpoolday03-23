@@ -5,19 +5,12 @@
 ** day03
 */
 
-#include <stdio.h>
-#include <unistd.h>
-
-void myputchar(char c)
-{
-    write(1,&c,1);
-}
-
 int my_print_alpha(void)
 {
     char lettre = 'a';
-    for(lettre = 'a'; lettre <= 'z';lettre ++)
-    {
-        myputchar(lettre);
+
+    for (lettre = 'a'; lettre <= 'z'; lettre++){
+        my_putchar(lettre);
     }
-    myputchar('\n');
+    my_putchar('\n');
+}
