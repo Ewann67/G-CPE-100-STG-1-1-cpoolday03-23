@@ -29,7 +29,3 @@ int my_print_digits(void)
 	myputchar('\n');
 }
 
-int main(void)
-{
-    my_print_digits();
-}
