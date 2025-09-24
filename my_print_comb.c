@@ -17,32 +17,30 @@ void putnbr(int nb)
 {
     my_putchar(nb + '0');
 }
-
-int my_print_digits(void)
+void lop(int d, int c )
 {
-    int mil = 1;
-    int cent = 1;
-    int di = 1;
-	
-	 for (mil = 0; mil <= 9; mil++)
-             {
-                 for (cent =0; cent <=9; cent++){ 
-                      for (di = 0; di <=9; di++){
-                          putnbr(mil);
-                          putnbr(cent);
-                          putnbr(di);
-                           if (di == 9 && cent == 9 && mil == 9){
-                               break;
-                               }else{
-                                     my_putchar(',');
-                                     my_putchar(' ');
-                                      }
-                        }
-                }		
-	}
-	my_putchar('\n');
+for (int unit = d + 1; unit < 10; unit++){
+    putnbr(c);
+    putnbr(d);
+    putnbr(unit);
+    if (c < 7){
+        my_putchar(',');
+        my_putchar(' ');
+        }
 }
+int my_print_comb(void)
+{
+    for (int cent = 0; cent <10; cent++){
+        for (int diz = cent + 1;diz < 10; diz++){
+            lop(diz,cent);               
+            }
+        }
+
+    }
+    my_putchar('\n');
+}
+
 int main(void)
 {
-    my_print_digits();
+my_print_comb();
 }
