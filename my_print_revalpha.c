@@ -8,6 +8,8 @@
 #include <stdio.h>
 #include <unistd.h>
 
+void my_putchar(char c);
+
 int my_print_revalpha(void)
 {
     char lettre = 'z';
