@@ -17,9 +17,9 @@ void put_nbr(int nb)
 
 int my_print_digits(void)
 {
-    int number = 1;
+    int number = 0;
 
-    for (number = 1; number < 10; number++){
+    for (number = 0; number < 10; number++){
         put_nbr(number);
     }
     my_putchar('\n');
