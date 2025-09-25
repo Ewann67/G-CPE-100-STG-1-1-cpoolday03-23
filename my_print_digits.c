@@ -8,8 +8,6 @@
 #include <stdio.h>
 #include <unistd.h>
 
-void my_putchar(char c)
-
 void putnbr(int nb)
 {
     my_putchar(nb + '0');
