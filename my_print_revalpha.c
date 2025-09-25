@@ -5,6 +5,9 @@
 ** day03
 */
 
+#include <stdio.h>
+#include <unistd.h>
+
 int my_print_revalpha(void)
 {
     char lettre = 'z';
