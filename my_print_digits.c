@@ -10,7 +10,7 @@
 
 void my_putchar(char c);
 
-void putnbr(int nb)
+void put_nbr(int nb)
 {
     my_putchar(nb + '0');
 }
@@ -20,7 +20,7 @@ int my_print_digits(void)
     int number = 1;
 
     for (number = 1; number < 10; number++){
-        putnbr(number);
+        put_nbr(number);
     }
     my_putchar('\n');
     return (0);
