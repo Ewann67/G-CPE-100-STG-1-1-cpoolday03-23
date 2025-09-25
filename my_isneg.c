@@ -5,7 +5,7 @@
 ** day03
 */
 
-void my_putchar(char c)
+void my_putchar(char c);
 
 int my_isneg(int n)
 {
