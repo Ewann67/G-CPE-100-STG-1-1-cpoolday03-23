@@ -8,6 +8,8 @@
 #include <stdio.h>
 #include <unistd.h>
 
+void my_putchar(char c);
+
 int my_print_alpha(void)
 {
     char lettre = 'a';
@@ -16,4 +18,5 @@ int my_print_alpha(void)
         my_putchar(lettre);
     }
     my_putchar('\n');
+    return (0);
 }
