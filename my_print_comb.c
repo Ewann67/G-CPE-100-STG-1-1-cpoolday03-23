@@ -8,11 +8,6 @@
 #include <stdio.h>
 #include <unistd.h>
 
-void my_putchar(char c)
-{
-    write(1, &c, 1);
-}
-
 void putnbr(int nb)
 {
     my_putchar(nb + '0');
@@ -40,9 +35,4 @@ int my_print_comb(void)
     }
     my_putchar('\n');
     return(0);
-}
-
-int main(void)
-{
-    my_print_comb();
 }
